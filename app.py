@@ -384,9 +384,10 @@ class InstagramManager:
                         "following_count": 0
                     }
                 }
-            
-        except Exception as e:
-            logger.error(f"Login error for {username}: {str(e)}")
+
+            except Exception as e:
+    logger.exception(f"Login error for {username}")
+    return False, f"Giriş hatası: {str(e)}", None
             return False, f"Giriş hatası: {str(e)}", None
     
     def get_client(self, username: str) -> Optional[Client]:
