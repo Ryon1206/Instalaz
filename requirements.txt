@@ -1,0 +1,10 @@
+Flask
+Flask-CORS
+instagrapi==2.3.0
+moviepy==1.0.3
+Pillow
+numpy<2
+redis
+requests
+opencv-python-headless
+gunicorn
