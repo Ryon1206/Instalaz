@@ -385,9 +385,8 @@ class InstagramManager:
                     }
                 }
 
-            except Exception as e:
-    logger.exception(f"Login error for {username}")
-    return False, f"Giriş hatası: {str(e)}", None
+        except Exception as e:
+            logger.exception(f"Login error for {username}")
             return False, f"Giriş hatası: {str(e)}", None
     
     def get_client(self, username: str) -> Optional[Client]:
