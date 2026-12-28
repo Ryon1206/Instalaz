@@ -836,7 +836,6 @@ def generate_unique_filename(original_filename: str) -> str:
 
 # Flask route'ları
 @app.route('/')
-@app.route('/')
 def index():
     if 'username' in session:
         return redirect(url_for('dashboard'))
