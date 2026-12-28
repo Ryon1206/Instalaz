@@ -836,12 +836,11 @@ def generate_unique_filename(original_filename: str) -> str:
 
 # Flask route'ları
 @app.route('/')
+@app.route('/')
 def index():
-    """Ana sayfa — login varsa dashboard'a yönlendir, yoksa landing göster."""
     if 'username' in session:
         return redirect(url_for('dashboard'))
-    return render_template('index.html')
-
+    return redirect(url_for('login_page'))
 @app.route('/login', methods=['GET'])
 def login_page():
     """Giriş sayfasını gösterir"""
